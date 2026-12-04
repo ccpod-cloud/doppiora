@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://ccpod-cloud.github.io/doppiora/privacy/">
+<title>Doppiora · Privacy</title>
+<style>
+:root{--ink:#14181f;--muted:#5a6270;--bg:#f6f7f9;--card:#fff;--line:#dfe3ea;--primary:#2255d4}
+@media (prefers-color-scheme:dark){:root{--ink:#e8ebf0;--muted:#a1a9b8;--bg:#0f1218;--card:#161b24;--line:#2a313e;--primary:#7aa2ff}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 72px}
+h1{font-size:30px;line-height:1.2;margin:8px 0 6px}h2{font-size:19px;margin:28px 0 8px}
+.muted{color:var(--muted)}hr{border:0;border-top:1px solid var(--line);margin:44px 0}
+a{color:var(--primary)}li{margin:4px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 20px 16px;margin-top:16px}
+</style>
+</head>
+<body>
+<main>
+<p class="muted"><a href="../">← Doppiora</a> · <a href="#en" lang="en">English</a> · <a href="#delete">Elimina i dati / Delete data</a></p>
+<section lang="it">
+<h1>Informativa sulla privacy di Doppiora</h1>
+<p>Ultimo aggiornamento: 4 dicembre 2026.</p>
+<h2>1. Chi siamo</h2>
+<p>Titolare del trattamento: Agere Lab, e-mail ciao@agerelab.online. Non è stato nominato un DPO.</p>
+<h2>2. In breve</h2>
+<p>Doppiora ti aiuta a trovare foto doppie e simili, screenshot e video pesanti, e a eliminare quelli che scegli. Non richiede un account. L'app legge le foto e i video della libreria e li confronta sul tuo telefono: le foto, le miniature e le impronte calcolate non vengono inviate a noi né ad altri, e non abbiamo un server che le riceve. Non ci sono pubblicità né tracciamento tra app e siti. I dati personali che trattiamo sono quelli legati all'acquisto di Doppiora Pro, tramite RevenueCat (punto 7), i dati tecnici delle richieste descritti al punto 6 e, se ci scrivi, il tuo indirizzo e-mail e il tuo messaggio (punto 10).</p>
+<h2>3. Accesso alle foto</h2>
+<p>Per cercare i doppioni l'app ti chiede l'accesso alla libreria di foto e video del telefono. Su iPhone usa PhotoKit, il sistema di Apple per la libreria Foto; su Android usa MediaStore, il sistema di Android per foto e video. L'app legge le informazioni che servono al confronto: la data, il tipo, cioè foto o video, le dimensioni in pixel, la durata dei video, il peso del file, se l'elemento è uno screenshot, una preferita o una Live Photo. Per ogni foto il telefono prepara una miniatura molto piccola, da cui l'app calcola un'impronta, cioè una serie di numeri che descrive l'aspetto dell'immagine e serve a riconoscere le foto quasi identiche. Il confronto avviene sul telefono.</p>
+<p>Puoi dare l'accesso a tutte le foto oppure, su iPhone e su Android 14 e versioni successive, a una parte che scegli tu. Con l'accesso limitato l'app vede, analizza e può proporti di eliminare le foto e i video che hai scelto, e non gli altri; per trovare tutti i doppioni serve l'accesso completo. Puoi aggiungere altre foto dall'app o cambiare l'accesso quando vuoi nelle impostazioni del telefono. Se neghi l'accesso, l'app non può cercare doppioni.</p>
+<p>Su iPhone le foto che sono conservate su iCloud e non sul telefono non vengono scaricate per l'analisi: l'app le segnala come non analizzate. Se apri l'anteprima di un video che è su iCloud, il sistema può scaricarlo da iCloud per mostrartelo. Su Android l'anteprima di un video si apre con il lettore video del telefono.</p>
+<h2>4. Dati che restano sul dispositivo</h2>
+<p>Le tue scelte, cioè le foto segnate da eliminare, quelle da tenere, i gruppi già rivisti e le decisioni dello scorrimento per mese, la data dell'ultima analisi e il contatore giornaliero della versione gratuita sono salvati in un file nella memoria dell'app sul tuo telefono. Il contatore registra quanti elementi hai eliminato oggi con la conferma del sistema: la versione gratuita ne permette 50 al giorno e il conteggio riparte a mezzanotte, secondo l'ora del telefono. Le impronte delle foto sono salvate in un altro file della memoria dell'app, così la volta dopo l'analisi è più veloce. Le miniature mostrate nell'app sono salvate nella cache dell'app: quando superano circa 150 MB l'app toglie le più vecchie. La lingua, l'aspetto, il livello di somiglianza scelto e lo stato di Pro sono salvati a parte, sempre sul telefono. Su Android l'app ricorda anche quali elementi ha spostato nel cestino, per mostrarli nella sua schermata «Cestino». Non riceviamo questi dati e non possiamo vederli. Se disinstalli l'app, il sistema li cancella.</p>
+<p>Quando elimini delle foto con l'app, le loro impronte e miniature vengono tolte. Su Android resta la miniatura piccola che serve alla schermata «Cestino»: viene tolta se elimini l'elemento in modo definitivo da Doppiora o con «Cancella i dati dell'app»; se il cestino lo svuota il sistema, la miniatura resta nella cache finché questa non supera circa 150 MB e l'app toglie le miniature più vecchie.</p>
+<p>Backup del sistema e telefono nuovo: le scelte usano i codici con cui il telefono riconosce le foto, che valgono su quel telefono, per questo l'app non le mette nel backup. Su iPhone il file delle scelte sta in una cartella esclusa dal backup, il file delle impronte è segnato come escluso dal backup e le miniature stanno nella cache, che il sistema non copia nel backup. Su iPhone la lingua, l'aspetto, il livello di somiglianza, lo stato di Pro e l'identificativo di RevenueCat sono salvati invece nella memoria interna dell'app, che il backup del telefono può copiare. Su Android il backup dei dati dell'app è spento, e su Android 12 e versioni successive i dati dell'app sono esclusi sia dal backup su Google sia dal trasferimento diretto da telefono a telefono. Le eventuali copie del backup di sistema le gestiscono Apple e Google secondo le impostazioni del tuo dispositivo e le loro informative: noi non le riceviamo.</p>
+<h2>5. Come vengono eliminate le foto</h2>
+<p>L'app ti propone le foto e i video da eliminare, ma decidi tu: prima vedi il riepilogo, poi è il sistema del telefono a chiederti la conferma. Se annulli, non viene eliminato niente e il contatore giornaliero non cambia. Su Android, se elimini più di 1000 elementi insieme, il sistema chiede una conferma per ogni blocco di 1000: se ne annulli una, gli elementi dei blocchi già confermati restano nel cestino. L'app non elimina le foto da sola.</p>
+<ul>
+<li>Su iPhone gli elementi eliminati passano nell'album «Eliminati di recente» dell'app Foto, da cui puoi recuperarli o eliminarli del tutto; il sistema li cancella poi secondo le proprie regole. Lo spazio si libera quando «Eliminati di recente» viene svuotato. Se usi Foto di iCloud, gli elementi spariscono anche dagli altri dispositivi collegati al tuo account. Le Live Photo si eliminano intere, foto e video. L'app non propone gli elementi che il sistema non permette di eliminare, per esempio quelli sincronizzati da un computer.</li>
+<li>Su Android gli elementi vanno nel cestino del sistema e il sistema li cancella alla scadenza che stabilisce. Nella schermata «Cestino» di Doppiora vedi quelli spostati dall'app, con i giorni che mancano alla scadenza, e puoi ripristinarli o eliminarli subito in modo definitivo, sempre con la conferma del sistema. Il cestino di sistema può non coincidere con quello dell'app Galleria del produttore del telefono.</li>
+</ul>
+<h2>6. Permessi e connessioni</h2>
+<ul>
+<li>Foto e video: lettura della libreria, come descritto al punto 3. Su Android l'app chiede il permesso per foto e video, che su Android 11 e 12 è il permesso di lettura della memoria, e su Android 14 e versioni successive il permesso per l'accesso parziale; non chiede l'accesso a tutti i file del telefono.</li>
+<li>Internet: all'apertura l'app si collega a RevenueCat per leggere lo stato dell'acquisto e, tramite lo store, il prezzo di Doppiora Pro (punto 7), anche se non acquisti niente. Quando lo chiedi tu, l'app apre nel browser questa informativa e i termini d'uso. Queste pagine sono ospitate su GitHub Pages, servizio di GitHub, Inc. (USA): come ogni sito, GitHub riceve i dati tecnici della richiesta, per esempio l'indirizzo IP. L'app non fa altre connessioni di rete, a parte lo scaricamento da iCloud di un video di cui chiedi l'anteprima, descritto al punto 3; i caratteri tipografici sono inclusi nell'app.</li>
+</ul>
+<p>L'app non chiede accesso a posizione, fotocamera, rubrica, microfono o notifiche.</p>
+<h2>7. Acquisti e RevenueCat</h2>
+<p>Doppiora Pro è un acquisto in-app una tantum, non un abbonamento, gestito da Apple App Store o Google Play. Noi non vediamo e non conserviamo i dati di pagamento come carta, nome e indirizzo. Per gli acquisti su Android l'app usa la libreria di fatturazione di Google Play, che invia a Google dati tecnici sul suo funzionamento, per esempio l'esito delle richieste e gli errori di connessione; Google li tratta come titolare secondo la propria informativa: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+<p>Per verificare l'acquisto e ripristinarlo su un altro dispositivo usiamo RevenueCat, servizio di RevenueCat, Inc. (USA). L'SDK di RevenueCat si avvia quando apri l'app, anche se non acquisti niente. RevenueCat riceve: un identificativo casuale generato sul telefono dall'SDK di RevenueCat, che è un dato pseudonimo perché non contiene il tuo nome o la tua e-mail ma identifica la tua installazione; le informazioni sull'acquisto, cioè prodotto, data, stato e ricevuta dello store; il paese dello store; dati tecnici della richiesta come l'indirizzo IP, il tipo di dispositivo e il sistema operativo. L'app non invia a RevenueCat le tue foto, le miniature, le impronte, le tue scelte o il contatore giornaliero. RevenueCat ci mostra statistiche sulle vendite e lo storico degli acquisti di ogni identificativo, che consultiamo per l'assistenza e per le richieste sui tuoi dati; non usiamo strumenti che analizzano come usi l'app.</p>
+<p>RevenueCat agisce come nostro responsabile del trattamento. Informativa di RevenueCat: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
+<h2>8. Cancella i dati dell'app</h2>
+<p>In «Impostazioni», dopo la conferma, «Cancella i dati dell'app» toglie da questo telefono le tue scelte, la data dell'ultima analisi, le impronte, le miniature salvate e il livello di somiglianza, insieme alle copie di sicurezza interne del file delle scelte, e riporta l'aspetto all'impostazione iniziale. Le foto e i video non vengono toccati. Subito dopo l'app analizza di nuovo la libreria e quindi ricalcola le impronte. Restano la lingua, l'identificativo di RevenueCat e lo stato di Pro salvato sul telefono, perché l'acquisto è legato al tuo account dello store. Resta anche il contatore di oggi, perché cancellare i dati non azzera il limite giornaliero, e su Android resta l'elenco degli elementi nel «Cestino» di Doppiora, perché quegli elementi sono ancora nel cestino del sistema. «Cancella i dati dell'app» non tocca le copie già presenti nel backup di sistema.</p>
+<h2>9. Cosa non facciamo</h2>
+<p>L'app non ha account, pubblicità, strumenti che analizzano come usi l'app o tracciamento tra app e siti, e non usa la posizione. Non riceviamo le tue foto e non le usiamo per addestrare sistemi di intelligenza artificiale. Non vendiamo dati e non prendiamo decisioni automatizzate che ti riguardano.</p>
+<h2>10. Conservazione e base giuridica</h2>
+<ul>
+<li>Dati sul telefono: restano sul telefono finché non li elimini dall'app o non disinstalli l'app. Non li trattiamo noi.</li>
+<li>Dati dell'acquisto presso RevenueCat: li conserviamo finché servono per riconoscere e ripristinare il tuo acquisto, secondo la politica di RevenueCat, oppure finché non ci chiedi di cancellarli, salvo quelli che dobbiamo conservare per obblighi di legge. Base giuridica: esecuzione del contratto (art. 6.1.b GDPR), cioè fornirti la versione Pro che hai acquistato.</li>
+<li>L'identificativo di RevenueCat e i dati tecnici delle richieste, come l'indirizzo IP, ricevuti da RevenueCat all'avvio dell'app anche se non hai acquistato niente, e i dati tecnici ricevuti da GitHub quando apri queste pagine: base giuridica il nostro legittimo interesse a far funzionare e proteggere l'app e il sito (art. 6.1.f GDPR). Li conservano RevenueCat e GitHub secondo le loro informative.</li>
+<li>E-mail che ci mandi: usiamo il tuo indirizzo e il messaggio per risponderti e li conserviamo per il tempo necessario a gestire la richiesta e le eventuali richieste successive collegate, poi li cancelliamo. Base giuridica: esecuzione del contratto (art. 6.1.b GDPR) se la richiesta riguarda l'app o l'acquisto, altrimenti il nostro legittimo interesse a risponderti (art. 6.1.f GDPR).</li>
+<li>Trasferimento negli Stati Uniti: RevenueCat e GitHub hanno sede negli Stati Uniti. Per RevenueCat il trasferimento avviene con le clausole contrattuali standard previste dal suo accordo sul trattamento dei dati; GitHub aderisce all'EU-U.S. Data Privacy Framework e tratta i dati delle visite secondo la propria informativa: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a></li>
+</ul>
+<h2>11. I tuoi diritti</h2>
+<p>Hai diritto di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione (artt. 15-21 GDPR). Per esercitarli scrivi a ciao@agerelab.online: rispondiamo entro 30 giorni. Per i dati di acquisto presso RevenueCat indica, se la conosci, la data dell'acquisto, così possiamo trovare il tuo identificativo e chiederne la cancellazione. Hai anche diritto di proporre reclamo al Garante per la protezione dei dati personali (www.garanteprivacy.it) o all'autorità di controllo del paese in cui vivi.</p>
+<h2 id="delete">12. Come eliminare i dati</h2>
+<ul>
+<li><strong>Scelte, impronte e miniature</strong>: usa «Cancella i dati dell'app» in «Impostazioni» oppure disinstalla l'app. Le eventuali copie del backup di sistema le gestisci tu dal telefono e dal tuo account Apple o Google.</li>
+<li><strong>Dati dell'acquisto</strong>, cioè l'identificativo dell'app presso RevenueCat: scrivi a <a href="mailto:ciao@agerelab.online?subject=Eliminazione%20dati%20Doppiora">ciao@agerelab.online</a> con oggetto «Eliminazione dati Doppiora». Rispondiamo entro 30 giorni. Lo storico degli acquisti resta presso Apple o Google secondo le loro regole.</li>
+</ul>
+<h2>13. Minori</h2>
+<p>L'app non è rivolta ai bambini. Non raccogliamo consapevolmente dati di minori.</p>
+<h2>14. Modifiche</h2>
+<p>Se cambierà qualcosa, per esempio con l'aggiunta di nuove funzioni che inviano dati, aggiorneremo prima questa informativa e la data in alto, e aggiorneremo la dichiarazione dei dati negli store.</p>
+<h2>15. Contatti</h2>
+<p>ciao@agerelab.online. Di solito rispondiamo in pochi giorni.</p>
+<p>I <a href="../terms/">Termini d'uso</a> sono qui.</p>
+</section>
+<hr>
+<section lang="en" id="en">
+<h1>Doppiora Privacy Policy</h1>
+<p>Last updated: 4 December 2026.</p>
+<h2>1. Who we are</h2>
+<p>Data controller: Agere Lab, email ciao@agerelab.online. No DPO has been appointed.</p>
+<h2>2. In short</h2>
+<p>Doppiora helps you find duplicate and similar photos, screenshots and large videos, and delete the ones you choose. It needs no account. The app reads the photos and videos in your library and compares them on your phone: the photos, thumbnails and computed fingerprints are not sent to us or to anyone else, and we have no server that receives them. There are no ads and no cross-app or cross-site tracking. The personal data we process is the data linked to the purchase of Doppiora Pro, through RevenueCat (section 7), the technical request data described in section 6 and, if you write to us, your email address and your message (section 10).</p>
+<h2>3. Photo access</h2>
+<p>To look for duplicates the app asks for access to your phone's photo and video library. On iPhone it uses PhotoKit, Apple's system for the Photos library; on Android it uses MediaStore, Android's system for photos and videos. The app reads the information it needs for the comparison: date, type, that is photo or video, size in pixels, video length, file size, and whether the item is a screenshot, a favourite or a Live Photo. For each photo the phone prepares a very small thumbnail, from which the app computes a fingerprint, that is a series of numbers that describes how the image looks and is used to recognise near-identical photos. The comparison takes place on the phone.</p>
+<p>You can give access to all your photos or, on iPhone and on Android 14 and later, to a selection you choose. With limited access the app sees, analyses and can suggest deleting the photos and videos you selected, and not the others; to find every duplicate it needs full access. You can add more photos from the app or change the access at any time in your phone's settings. If you deny access, the app cannot look for duplicates.</p>
+<p>On iPhone, photos that are stored in iCloud and not on the phone are not downloaded for the analysis: the app marks them as not analysed. If you open the preview of a video that is in iCloud, the system may download it from iCloud to show it to you. On Android a video preview opens in your phone's video player.</p>
+<h2>4. Data that stays on your device</h2>
+<p>Your choices, that is the photos marked for deletion, the ones to keep, the groups already reviewed and the decisions in the month-by-month review, the date of the last analysis and the daily counter of the free version are stored in a file in the app's storage on your phone. The counter records how many items you deleted today with the system's confirmation: the free version allows 50 a day and the count starts again at midnight, phone time. The photo fingerprints are stored in another file in the app's storage, so that the next analysis is faster. The thumbnails shown in the app are stored in the app's cache: when they exceed about 150 MB the app removes the oldest ones. Language, appearance, the chosen similarity level and your Pro status are stored separately, also on the phone. On Android the app also remembers which items it moved to the trash, to show them in its "Trash" screen. We do not receive this data and cannot see it. If you uninstall the app, the system deletes it.</p>
+<p>When you delete photos with the app, their fingerprints and thumbnails are removed. On Android the small thumbnail used by the "Trash" screen stays: it is removed if you delete the item permanently in Doppiora or use "Clear app data"; if the system empties the trash, the thumbnail stays in the cache until the cache exceeds about 150 MB and the app removes the oldest thumbnails.</p>
+<p>System backups and new phones: your choices use the codes your phone uses to recognise photos, which apply to that phone, so the app keeps them out of backups. On iPhone the choices file is in a folder excluded from backup, the fingerprints file is marked as excluded from backup and the thumbnails are in the cache, which the system does not copy to backups. On iPhone, language, appearance, similarity level, your Pro status and the RevenueCat identifier are instead stored in the app's internal storage, which your phone's backup may copy. On Android the backup of the app's data is turned off, and on Android 12 and later the app's data is excluded both from Google backup and from direct phone-to-phone transfer. Apple and Google manage any system backup copies according to your device settings and their policies: we do not receive them.</p>
+<h2>5. How photos are deleted</h2>
+<p>The app suggests photos and videos to delete, but you decide: first you see the summary, then your phone's system asks you to confirm. If you cancel, nothing is deleted and the daily counter does not change. On Android, if you delete more than 1,000 items at once, the system asks for a confirmation for each block of 1,000: if you cancel one, the items in the blocks already confirmed stay in the trash. The app does not delete photos on its own.</p>
+<ul>
+<li>On iPhone deleted items move to the "Recently Deleted" album in the Photos app, where you can recover them or delete them completely; the system then removes them according to its own rules. Space is freed when "Recently Deleted" is emptied. If you use iCloud Photos, the items also disappear from the other devices linked to your account. Live Photos are deleted whole, photo and video. The app does not suggest items that the system does not allow it to delete, for example items synced from a computer.</li>
+<li>On Android items go to the system trash and the system removes them when they expire, on the date it sets. In Doppiora's "Trash" screen you see the items the app moved there, with the days left before they expire, and you can restore them or delete them permanently straight away, again with the system's confirmation. The system trash may not be the same as the trash of your phone maker's Gallery app.</li>
+</ul>
+<h2>6. Permissions and connections</h2>
+<ul>
+<li>Photos and videos: reading the library, as described in section 3. On Android the app asks for the photo and video permission, which on Android 11 and 12 is the storage read permission, and on Android 14 and later the permission for partial access; it does not ask for access to all files on the phone.</li>
+<li>Internet: when you open the app, it connects to RevenueCat to read your purchase status and, through the store, the price of Doppiora Pro (section 7), even if you buy nothing. When you ask, the app opens this policy and the terms of use in the browser. These pages are hosted on GitHub Pages, a service of GitHub, Inc. (USA): like any website, GitHub receives technical request data, for example your IP address. The app makes no other network connections, apart from the download from iCloud of a video whose preview you ask for, described in section 3; its fonts are included in the app.</li>
+</ul>
+<p>The app does not ask for access to your location, camera, contacts, microphone or notifications.</p>
+<h2>7. Purchases and RevenueCat</h2>
+<p>Doppiora Pro is a one-time in-app purchase, not a subscription, handled by the Apple App Store or Google Play. We do not see or store your payment details such as card, name and address. For purchases on Android the app uses the Google Play Billing Library, which sends Google technical data about how it works, for example request results and connection errors; Google processes it as an independent controller under its own privacy policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</p>
+<p>To verify the purchase and restore it on another device we use RevenueCat, a service of RevenueCat, Inc. (USA). The RevenueCat SDK starts when you open the app, even if you buy nothing. RevenueCat receives: a random identifier generated on the phone by the RevenueCat SDK, which is pseudonymous data because it does not contain your name or email but identifies your installation; purchase information, that is product, date, status and store receipt; the store country; technical request data such as IP address, device type and operating system. The app does not send your photos, thumbnails, fingerprints, choices or daily counter to RevenueCat. RevenueCat shows us sales statistics and the purchase history of each identifier, which we look at for support and for requests about your data; we do not use any tools that analyse how you use the app.</p>
+<p>RevenueCat acts as our processor. RevenueCat's privacy policy: <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a></p>
+<h2>8. Clear app data</h2>
+<p>In "Settings", after confirmation, "Clear app data" removes from this phone your choices, the date of the last analysis, the fingerprints, the saved thumbnails and the similarity level, together with the internal safety copies of the choices file, and resets the appearance to its initial setting. Your photos and videos are not touched. Straight afterwards the app analyses the library again and so computes the fingerprints again. The language, the RevenueCat identifier and the Pro status saved on the phone remain, because the purchase is linked to your store account. Today's counter also remains, because deleting the data does not reset the daily limit, and on Android the list of items in Doppiora's "Trash" remains, because those items are still in the system trash. "Clear app data" does not touch copies already in the system backup.</p>
+<h2>9. What we do not do</h2>
+<p>The app has no account, ads, tools that analyse how you use the app or cross-app and cross-site tracking, and it does not use your location. We do not receive your photos and do not use them to train artificial intelligence systems. We do not sell data and do not make automated decisions about you.</p>
+<h2>10. Retention and legal basis</h2>
+<ul>
+<li>Data on the phone: it stays on the phone until you delete it in the app or uninstall the app. We do not process it.</li>
+<li>Purchase data at RevenueCat: we keep it as long as needed to recognise and restore your purchase, in line with RevenueCat's policy, or until you ask us to delete it, except data we must keep to meet legal obligations. Legal basis: performance of a contract under Art. 6(1)(b) GDPR, that is providing the Pro version you bought.</li>
+<li>The RevenueCat identifier and technical request data, such as your IP address, received by RevenueCat when the app starts even if you have bought nothing, and technical data received by GitHub when you open these pages: legal basis our legitimate interest in running and protecting the app and the website, under Art. 6(1)(f) GDPR. RevenueCat and GitHub keep it according to their policies.</li>
+<li>Emails you send us: we use your address and message to reply to you and keep them for as long as needed to handle your request and any related follow-up, then delete them. Legal basis: performance of a contract, Art. 6(1)(b) GDPR, if the request concerns the app or the purchase; otherwise our legitimate interest in replying to you, Art. 6(1)(f) GDPR.</li>
+<li>Transfer to the United States: RevenueCat and GitHub are based in the United States. For RevenueCat the transfer relies on the standard contractual clauses in its data processing agreement; GitHub participates in the EU-U.S. Data Privacy Framework and processes visit data according to its own privacy statement: <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement</a></li>
+</ul>
+<h2>11. Your rights</h2>
+<p>You have the right of access, rectification, erasure, restriction, portability and objection (Arts. 15-21 GDPR). To exercise them, write to ciao@agerelab.online: we reply within 30 days. For purchase data held by RevenueCat, give the purchase date if you know it, so we can find your identifier and ask for its deletion. You also have the right to lodge a complaint with the Italian Data Protection Authority, the Garante per la protezione dei dati personali (www.garanteprivacy.it), or with the supervisory authority of the country where you live.</p>
+<h2 id="delete-en">12. How to delete your data</h2>
+<ul>
+<li><strong>Choices, fingerprints and thumbnails</strong>: use "Clear app data" in "Settings" or uninstall the app. You manage any system backup copies from your phone and your Apple or Google account.</li>
+<li><strong>Purchase data</strong>, that is your app identifier held by RevenueCat: email <a href="mailto:ciao@agerelab.online?subject=Data%20deletion%20Doppiora">ciao@agerelab.online</a> with the subject "Data deletion Doppiora". We reply within 30 days. Purchase history stays with Apple or Google under their own rules.</li>
+</ul>
+<h2>13. Children</h2>
+<p>The app is not aimed at children. We do not knowingly collect children's data.</p>
+<h2>14. Changes</h2>
+<p>If anything changes, for example with new features that send data, we will first update this policy and the date above, and update the data declaration in the stores.</p>
+<h2>15. Contact</h2>
+<p>ciao@agerelab.online. We usually reply within a few days.</p>
+<p>The <a href="../terms/#en">Terms of Use</a> are here.</p>
+</section>
+<p class="muted"><a href="../">Doppiora</a> · Agere Lab · <a href="mailto:ciao@agerelab.online">ciao@agerelab.online</a></p>
+</main>
+</body>
+</html>
